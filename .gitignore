@@ -1,0 +1,10 @@
+.idea/
+.env
+.venv/
+venv/
+ENV/
+data/.~lock.sample_prices.csv#
+info/raport.aux
+info/raport.log
+info/raport.synctex.gz
+info/raport.tex
